@@ -195,4 +195,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*SnowRunner · Updated 2026-12-16 · Shared under the MIT License*
+*SnowRunner · Updated 2026-12-17 · Shared under the MIT License*
